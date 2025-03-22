@@ -6,23 +6,6 @@
 
 Welcome to the comprehensive documentation for the **Smart City Data Lake with Analytics** project. This wiki is designed to provide an end-to-end overview, technical details, and usage instructions for the project. Whether you are a developer, a data engineer, or a stakeholder, this guide covers everything from architecture and modules to deployment and future enhancements.
 
-## Table of Contents
-
-- [[Overview](https://chatgpt.com/?model=o3-mini-high&temporary-chat=true#overview)](#overview)
-- [[Project Architecture](https://chatgpt.com/?model=o3-mini-high&temporary-chat=true#project-architecture)](#project-architecture)
-- [[Modules and File Descriptions](https://chatgpt.com/?model=o3-mini-high&temporary-chat=true#modules-and-file-descriptions)](#modules-and-file-descriptions)
-  - [[Root Configuration Files](https://chatgpt.com/?model=o3-mini-high&temporary-chat=true#root-configuration-files)](#root-configuration-files)
-  - [[Data Sources](https://chatgpt.com/?model=o3-mini-high&temporary-chat=true#data-sources)](#data-sources)
-  - [[Data Lake](https://chatgpt.com/?model=o3-mini-high&temporary-chat=true#data-lake)](#data-lake)
-  - [[Streaming Infrastructure](https://chatgpt.com/?model=o3-mini-high&temporary-chat=true#streaming-infrastructure)](#streaming-infrastructure)
-  - [[Machine Learning Components](https://chatgpt.com/?model=o3-mini-high&temporary-chat=true#machine-learning-components)](#machine-learning-components)
-  - [[Dashboard](https://chatgpt.com/?model=o3-mini-high&temporary-chat=true#dashboard)](#dashboard)
-- [[Theoretical Background](https://chatgpt.com/?model=o3-mini-high&temporary-chat=true#theoretical-background)](#theoretical-background)
-- [[Installation and Setup](https://chatgpt.com/?model=o3-mini-high&temporary-chat=true#installation-and-setup)](#installation-and-setup)
-- [[Usage](https://chatgpt.com/?model=o3-mini-high&temporary-chat=true#usage)](#usage)
-- [[Deployment with Docker](https://chatgpt.com/?model=o3-mini-high&temporary-chat=true#deployment-with-docker)](#deployment-with-docker)
-- [[Testing and Future Improvements](https://chatgpt.com/?model=o3-mini-high&temporary-chat=true#testing-and-future-improvements)](#testing-and-future-improvements)
-- [[License](https://chatgpt.com/?model=o3-mini-high&temporary-chat=true#license)](#license)
 
 ---
 
